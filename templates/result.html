@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classification Result</title>
+    <style>
+        body {
+            background: linear-gradient(120deg, #f8cdda, #1d2b64);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: 'Arial', sans-serif;
+        }
+        .container {
+            width: 450px;
+            padding: 30px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        img {
+            width: 100%;
+            max-height: 300px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+        .result {
+            font-size: 24px;
+            color: #4CAF50;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        .explanation {
+            font-size: 18px;
+            color: #333;
+            margin: 10px 0;
+        }
+        button {
+            width: 100%;
+            padding: 15px;
+            background-color: #1d2b64;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Result</h2>
+
+    <!-- Displaying the uploaded image -->
+    <img src="{{ image_path }}" alt="Uploaded Image">
+
+    <!-- Displaying classification result -->
+    <div class="result">
+        Classification Result: {{ result }}
+    </div>
+
+    <!-- Displaying explanation -->
+    <div class="explanation">
+        Explanation: {{ explanation }}
+    </div>
+
+    <!-- Go Back Button -->
+    <form action="/upload" method="GET">
+        <button type="submit">Go Back</button>
+    </form>
+</div>
+
+</body>
+</html>
